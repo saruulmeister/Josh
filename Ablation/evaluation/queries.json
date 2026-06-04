@@ -1,0 +1,402 @@
+[
+  {
+    "query_id": "q001",
+    "query": "What does CRS say about The Department of Energy\u2019s Appliance and Equipment Standards Program?",
+    "source_doc": "R47038",
+    "relevant_docs": [
+      "R47038"
+    ]
+  },
+  {
+    "query_id": "q002",
+    "query": "What does CRS say about Short- and Long-Term Solutions to Extreme Drought in the Western United States?",
+    "source_doc": "TE10076",
+    "relevant_docs": [
+      "TE10076"
+    ]
+  },
+  {
+    "query_id": "q003",
+    "query": "What does CRS say about Sub-Saharan Africa: Overview and U.S. Engagement?",
+    "source_doc": "R45428",
+    "relevant_docs": [
+      "R45428"
+    ]
+  },
+  {
+    "query_id": "q004",
+    "query": "What does CRS say about United Nations Issues: U.S. Funding of U.N. Peacekeeping?",
+    "source_doc": "IF10597",
+    "relevant_docs": [
+      "IF10597"
+    ]
+  },
+  {
+    "query_id": "q005",
+    "query": "What does CRS say about The Dutch Parliamentary Elections: Outcome and Implications?",
+    "source_doc": "IN10672",
+    "relevant_docs": [
+      "IN10672"
+    ]
+  },
+  {
+    "query_id": "q006",
+    "query": "What does CRS say about Japan-U.S. Beef Trade Issues?",
+    "source_doc": "RS22115",
+    "relevant_docs": [
+      "RS22115"
+    ]
+  },
+  {
+    "query_id": "q007",
+    "query": "What does CRS say about Federal Voluntary Voting System Guidelines: Issues?",
+    "source_doc": "RS22363",
+    "relevant_docs": [
+      "RS22363"
+    ]
+  },
+  {
+    "query_id": "q008",
+    "query": "What does CRS say about Army Corps Easement Process and Dakota Access Pipeline Easement Status?",
+    "source_doc": "IN10644",
+    "relevant_docs": [
+      "IN10644"
+    ]
+  },
+  {
+    "query_id": "q009",
+    "query": "What does CRS say about Agency Budgetary Discretion: Transfers and Reprogramming?",
+    "source_doc": "IG10064",
+    "relevant_docs": [
+      "IG10064"
+    ]
+  },
+  {
+    "query_id": "q010",
+    "query": "What does CRS say about The House of Representatives Apportionment Formula: An Analysis of Proposals for Change and Their Impact on States?",
+    "source_doc": "RL31074",
+    "relevant_docs": [
+      "RL31074"
+    ]
+  },
+  {
+    "query_id": "q011",
+    "query": "What does CRS say about Congressional Rules and Practices Concerning User Fees and Other Nonrevenue Collections in the Federal Budget?",
+    "source_doc": "R47292",
+    "relevant_docs": [
+      "R47292"
+    ]
+  },
+  {
+    "query_id": "q012",
+    "query": "What does CRS say about Statutory Modifications of the Application of NEPA?",
+    "source_doc": "98-417",
+    "relevant_docs": [
+      "98-417"
+    ]
+  },
+  {
+    "query_id": "q013",
+    "query": "What does CRS say about Older Americans Act Reauthorization: Side-by-Side Comparison of Current Law, H.R. 5293, and S. 3570?",
+    "source_doc": "RL33660",
+    "relevant_docs": [
+      "RL33660"
+    ]
+  },
+  {
+    "query_id": "q014",
+    "query": "What does CRS say about The Executive Budget Process: An Overview?",
+    "source_doc": "R47019",
+    "relevant_docs": [
+      "R47019"
+    ]
+  },
+  {
+    "query_id": "q015",
+    "query": "What does CRS say about CRS Issue Statement on NATO?",
+    "source_doc": "IS40353",
+    "relevant_docs": [
+      "IS40353"
+    ]
+  },
+  {
+    "query_id": "q016",
+    "query": "What does CRS say about The Child Support Enforcement Program: A Review of the Data?",
+    "source_doc": "RL32875",
+    "relevant_docs": [
+      "RL32875"
+    ]
+  },
+  {
+    "query_id": "q017",
+    "query": "What does CRS say about Why U.S. Agricultural Exports Have Declined in the 1980s?",
+    "source_doc": "84-223ENR",
+    "relevant_docs": [
+      "84-223ENR"
+    ]
+  },
+  {
+    "query_id": "q018",
+    "query": "What does CRS say about States' Obligations Under Additional Protocols to IAEA Comprehensive Safeguards Agreements?",
+    "source_doc": "ZZZC3B0E27D0610783B",
+    "relevant_docs": [
+      "ZZZC3B0E27D0610783B"
+    ]
+  },
+  {
+    "query_id": "q019",
+    "query": "What does CRS say about Rwanda\u2019s August 4 Presidential Election?",
+    "source_doc": "IN10743",
+    "relevant_docs": [
+      "IN10743"
+    ]
+  },
+  {
+    "query_id": "q020",
+    "query": "What does CRS say about Challenges and Opportunities for Oil and Gas Development in Different Price Environments?",
+    "source_doc": "TE10010",
+    "relevant_docs": [
+      "TE10010"
+    ]
+  },
+  {
+    "query_id": "q021",
+    "query": "What does CRS say about International Support for the U.S.-Led War on Terrorism?",
+    "source_doc": "RL31152",
+    "relevant_docs": [
+      "RL31152"
+    ]
+  },
+  {
+    "query_id": "q022",
+    "query": "What does CRS say about The Federal Bureau of Investigation and Terrorism Investigations?",
+    "source_doc": "R41780",
+    "relevant_docs": [
+      "R41780"
+    ]
+  },
+  {
+    "query_id": "q023",
+    "query": "What does CRS say about NATO Applicant States: A Status Report?",
+    "source_doc": "RL30168",
+    "relevant_docs": [
+      "RL30168"
+    ]
+  },
+  {
+    "query_id": "q024",
+    "query": "What does CRS say about Recent Changes in Federal Debt And Its Major Components?",
+    "source_doc": "RS20645",
+    "relevant_docs": [
+      "RS20645"
+    ]
+  },
+  {
+    "query_id": "q025",
+    "query": "What does CRS say about Major Disaster Assistance from the DRF: Virginia?",
+    "source_doc": "IF10104",
+    "relevant_docs": [
+      "IF10104"
+    ]
+  },
+  {
+    "query_id": "q026",
+    "query": "What does CRS say about Voting Rights Act: Supreme Court Provides \u201cGuideposts\u201d for Determining Violations of Section 2 in Brnovich v. DNC?",
+    "source_doc": "LSB10624",
+    "relevant_docs": [
+      "LSB10624"
+    ]
+  },
+  {
+    "query_id": "q027",
+    "query": "What does CRS say about GameStop-Related Market Volatility: Policy Issues?",
+    "source_doc": "IN11591",
+    "relevant_docs": [
+      "IN11591"
+    ]
+  },
+  {
+    "query_id": "q028",
+    "query": "What does CRS say about Protests in Hong Kong: The \u201cUmbrella Movement\u201d (Update)?",
+    "source_doc": "IF10005",
+    "relevant_docs": [
+      "IF10005"
+    ]
+  },
+  {
+    "query_id": "q029",
+    "query": "What does CRS say about Amendments to the Foreign Intelligence Surveillance Act, 1994-2006?",
+    "source_doc": "ZZZ58CA646011408432",
+    "relevant_docs": [
+      "ZZZ58CA646011408432"
+    ]
+  },
+  {
+    "query_id": "q030",
+    "query": "What does CRS say about USMCA: Automotive Rules of Origin?",
+    "source_doc": "IF12082",
+    "relevant_docs": [
+      "IF12082"
+    ]
+  },
+  {
+    "query_id": "q031",
+    "query": "What does CRS say about The Economic Effects of 9/11: A Retrospective Assessment?",
+    "source_doc": "RL31617",
+    "relevant_docs": [
+      "RL31617"
+    ]
+  },
+  {
+    "query_id": "q032",
+    "query": "What does CRS say about U.S. Global Health Assistance: FY2001-FY2019 Request?",
+    "source_doc": "R43115",
+    "relevant_docs": [
+      "R43115"
+    ]
+  },
+  {
+    "query_id": "q033",
+    "query": "What does CRS say about Status of FY2024 Labor, Health and Human Services, and Education Appropriations: In Brief?",
+    "source_doc": "R47622",
+    "relevant_docs": [
+      "R47622"
+    ]
+  },
+  {
+    "query_id": "q034",
+    "query": "What does CRS say about U.S.-Canada Relations amid Tariffs Under the International Emergency Economic Powers Act?",
+    "source_doc": "IN12533",
+    "relevant_docs": [
+      "IN12533"
+    ]
+  },
+  {
+    "query_id": "q035",
+    "query": "What does CRS say about Federal Business Disaster Assistance?",
+    "source_doc": "IG10047",
+    "relevant_docs": [
+      "IG10047"
+    ]
+  },
+  {
+    "query_id": "q036",
+    "query": "What does CRS say about Recent Shooting in San Francisco Raises Questions about \"Sanctuary Cities\" and Compliance with Immigration Detainers?",
+    "source_doc": "ZZZD7748C28683EB5C5",
+    "relevant_docs": [
+      "ZZZD7748C28683EB5C5"
+    ]
+  },
+  {
+    "query_id": "q037",
+    "query": "What does CRS say about Contesting the Seizure of Vehicles Under Civil Forfeiture: What Process Is Due??",
+    "source_doc": "LSB10581",
+    "relevant_docs": [
+      "LSB10581"
+    ]
+  },
+  {
+    "query_id": "q038",
+    "query": "What does CRS say about President Bush\u2019s 2003 Tax Cut Proposal: A Brief Overview?",
+    "source_doc": "RS21420",
+    "relevant_docs": [
+      "RS21420"
+    ]
+  },
+  {
+    "query_id": "q039",
+    "query": "What does CRS say about Courts Weigh Access to the Internet under the Americans with Disabilities Act?",
+    "source_doc": "LSB10127",
+    "relevant_docs": [
+      "LSB10127"
+    ]
+  },
+  {
+    "query_id": "q040",
+    "query": "What does CRS say about Kenya: Current Issues and U.S. Relations?",
+    "source_doc": "R48072",
+    "relevant_docs": [
+      "R48072"
+    ]
+  },
+  {
+    "query_id": "q041",
+    "query": "What does CRS say about Medicare Managed Care Provisions of Title II of S. 1, as Passed by the Senate, and H.R. 1, as Passed by the House?",
+    "source_doc": "RL32039",
+    "relevant_docs": [
+      "RL32039"
+    ]
+  },
+  {
+    "query_id": "q042",
+    "query": "What does CRS say about CRS Bibliography on U.S. Arms Sales for High School Debaters?",
+    "source_doc": "ZZZ4E067A0E0F5A736A",
+    "relevant_docs": [
+      "ZZZ4E067A0E0F5A736A"
+    ]
+  },
+  {
+    "query_id": "q043",
+    "query": "What does CRS say about The Accessibility of Federal Information and Data: A Brief Overview of Section 508 of the Rehabilitation Act?",
+    "source_doc": "IF12093",
+    "relevant_docs": [
+      "IF12093"
+    ]
+  },
+  {
+    "query_id": "q044",
+    "query": "What does CRS say about Senate Floor Procedure: A Summary?",
+    "source_doc": "97-368GOV",
+    "relevant_docs": [
+      "97-368GOV"
+    ]
+  },
+  {
+    "query_id": "q045",
+    "query": "What does CRS say about U.S. Fish and Wildlife Service: FY2018 Appropriations?",
+    "source_doc": "IF10724",
+    "relevant_docs": [
+      "IF10724"
+    ]
+  },
+  {
+    "query_id": "q046",
+    "query": "What does CRS say about Capital Income Tax Revisions and Effective Tax Rates?",
+    "source_doc": "RL32099",
+    "relevant_docs": [
+      "RL32099"
+    ]
+  },
+  {
+    "query_id": "q047",
+    "query": "What does CRS say about State Children\u2019s Health Insurance Program (CHIP) Legislative History?",
+    "source_doc": "R40229",
+    "relevant_docs": [
+      "R40229"
+    ]
+  },
+  {
+    "query_id": "q048",
+    "query": "What does CRS say about Central Asia: Regional Developments and Implications for U.S. Interests?",
+    "source_doc": "RL33458",
+    "relevant_docs": [
+      "RL33458"
+    ]
+  },
+  {
+    "query_id": "q049",
+    "query": "What does CRS say about Federal Procurement Restrictions on Organizational Conflicts of Interest?",
+    "source_doc": "LSB10772",
+    "relevant_docs": [
+      "LSB10772"
+    ]
+  },
+  {
+    "query_id": "q050",
+    "query": "What does CRS say about Securities/Antitrust Treatment of Charitable GiftAnnuities: Richie v. American Council on Gift Annuities, Inc.?",
+    "source_doc": "97-597",
+    "relevant_docs": [
+      "97-597"
+    ]
+  }
+]

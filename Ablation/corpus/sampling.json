@@ -1,0 +1,128 @@
+{
+  "target": 1500,
+  "seed": 42,
+  "floor": 25,
+  "csv_url": "https://www.everycrsreport.com/reports.csv",
+  "strata": {
+    "CP": {
+      "population": 1,
+      "sampled": 1
+    },
+    "IB": {
+      "population": 400,
+      "sampled": 26
+    },
+    "IF": {
+      "population": 3198,
+      "sampled": 207
+    },
+    "IG": {
+      "population": 93,
+      "sampled": 25
+    },
+    "IN": {
+      "population": 2360,
+      "sampled": 153
+    },
+    "IP": {
+      "population": 41,
+      "sampled": 25
+    },
+    "IPO": {
+      "population": 1,
+      "sampled": 1
+    },
+    "IS": {
+      "population": 32,
+      "sampled": 25
+    },
+    "LSB": {
+      "population": 1365,
+      "sampled": 88
+    },
+    "MB": {
+      "population": 19,
+      "sampled": 19
+    },
+    "R": {
+      "population": 6895,
+      "sampled": 293
+    },
+    "RL": {
+      "population": 4280,
+      "sampled": 277
+    },
+    "RS": {
+      "population": 2433,
+      "sampled": 157
+    },
+    "TE": {
+      "population": 91,
+      "sampled": 25
+    },
+    "ZZZ": {
+      "population": 69,
+      "sampled": 25
+    },
+    "ZZZA": {
+      "population": 9,
+      "sampled": 9
+    },
+    "ZZZAB": {
+      "population": 1,
+      "sampled": 1
+    },
+    "ZZZAFBB": {
+      "population": 1,
+      "sampled": 1
+    },
+    "ZZZC": {
+      "population": 4,
+      "sampled": 4
+    },
+    "ZZZCBCD": {
+      "population": 1,
+      "sampled": 1
+    },
+    "ZZZD": {
+      "population": 3,
+      "sampled": 3
+    },
+    "ZZZDBD": {
+      "population": 1,
+      "sampled": 1
+    },
+    "ZZZDBEC": {
+      "population": 1,
+      "sampled": 1
+    },
+    "ZZZE": {
+      "population": 4,
+      "sampled": 4
+    },
+    "ZZZED": {
+      "population": 1,
+      "sampled": 1
+    },
+    "ZZZF": {
+      "population": 2,
+      "sampled": 2
+    },
+    "ZZZFAA": {
+      "population": 1,
+      "sampled": 1
+    },
+    "ZZZFD": {
+      "population": 1,
+      "sampled": 1
+    },
+    "ZZZFE": {
+      "population": 1,
+      "sampled": 1
+    },
+    "other": {
+      "population": 1880,
+      "sampled": 122
+    }
+  }
+}
